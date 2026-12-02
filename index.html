@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>임대윤 · Daeyun Lim</title>
-<meta name="description" content="수원대학교 데이터과학부 · DS&ML 센터 학부연구생 임대윤. LLM 평가와 소량 데이터 도메인 AI를 연구합니다.">
+<meta name="description" content="수원대학교 데이터과학부 · DS&ML 센터 학부연구생 임대윤. 소량 데이터 비전과 모델 평가를 연구했고, 다음은 로봇과 제조로 갑니다.">
 <meta property="og:title" content="임대윤 · Daeyun Lim">
 <meta property="og:description" content="주장을 그대로 믿지 않고, 기준선과 비교해 직접 확인합니다.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
@@ -120,7 +120,7 @@ footer a{color:#fff}
     <div class="en">Daeyun Lim</div>
     <p class="tag">주장을 그대로 믿지 않고,<br>기준선과 비교해 직접 확인합니다</p>
     <div class="baseline"><span>baseline</span></div>
-    <div class="pills"><span class="pill">LLM 평가</span><span class="pill">소량 데이터 비전</span><span class="pill">학습 안정성</span></div>
+    <div class="pills"><span class="pill">소량 데이터 비전</span><span class="pill">시점 변화</span><span class="pill">모델 평가</span><span class="pill">→ 로봇 · 제조</span></div>
     <div class="links">
       <span>수원대학교 데이터과학부 · DS&amp;ML 센터 학부연구생</span>
       <a href="mailto:limdy0109@gmail.com">limdy0109@gmail.com</a>
@@ -138,14 +138,6 @@ footer a{color:#fff}
     <div class="grid2">
       <div class="card">
         <div class="q">Q1</div>
-        <h3>LLM은 수치를 다룰 때 어디서 무너지는가</h3>
-        <ul class="b">
-          <li><b>농업인 손상</b> — 설문 320개 변수를 문장으로 바꿔 LLM 8종이 위험을 추론. 큰 모델이 오히려 낮은 역스케일링</li>
-          <li><b>주가 보간</b> — 이론적 최적을 아는 과제로 11개 모델 비교. 22개 조건 모두 기준선 미달</li>
-        </ul>
-      </div>
-      <div class="card">
-        <div class="q">Q2</div>
         <h3>데이터가 아주 적을 때 무엇이 실제로 도움이 되는가</h3>
         <ul class="b">
           <li><b>결함 검출</b> — 클래스당 20장. 같은 양이라도 생성형 증강은 오르고 전통 증강은 떨어짐</li>
@@ -153,10 +145,31 @@ footer a{color:#fff}
           <li><b>캡스톤</b> — 'bias를 빼면 안정해진다'는 대형 모델의 관습을 직접 검정</li>
         </ul>
       </div>
+      <div class="card">
+        <div class="q">Q2</div>
+        <h3>LLM은 수치를 다룰 때 어디서 무너지는가</h3>
+        <ul class="b">
+          <li><b>농업인 손상</b> — 설문 320개 변수를 문장으로 바꿔 LLM 8종이 위험을 추론. 큰 모델이 오히려 낮은 역스케일링</li>
+          <li><b>주가 보간</b> — 이론적 최적을 아는 과제로 11개 모델 비교. 22개 조건 모두 기준선 미달</li>
+        </ul>
+      </div>
     </div>
     <div class="card tint" style="margin-top:20px">
       <div class="sk" style="letter-spacing:0">공통된 태도</div>
       <div style="font-size:18px;font-weight:700;margin-top:4px">기준선을 먼저 세우고, 결과를 보기 전에 판정 기준을 정하고, 실패한 실행도 지우지 않습니다.</div>
+    </div>
+    <h3 style="margin-top:36px">다음에 하고 싶은 연구</h3>
+    <div class="grid2">
+      <div class="card">
+        <div class="sk" style="letter-spacing:0">로봇</div>
+        <h3>시점이 바뀌어도 동작하는 로봇 정책</h3>
+        <p>최신 VLA도 카메라 시점만 바꾸면 성공률이 97%에서 60%로 떨어집니다 (<a href="https://arxiv.org/abs/2510.13626">LIBERO-Plus, 2025</a>). 구도전이 연구의 질문 — 새 시점의 소량 데이터, 증강, 기존 시점 데이터 중 무엇이 실제로 돕는가 — 를 로봇 정책으로 옮기려 합니다.</p>
+      </div>
+      <div class="card">
+        <div class="sk" style="letter-spacing:0">제조</div>
+        <h3>생성 데이터로 채우는 제조 AI</h3>
+        <p>결함 검출에서 생성형 증강은 성능을 올렸고 전통 증강은 떨어뜨렸습니다. 데이터가 적은 제조 현장에서 생성 데이터가 언제 돕고 언제 해치는지 통제 실험으로 가르려 합니다.</p>
+      </div>
     </div>
   </div>
 </section>
