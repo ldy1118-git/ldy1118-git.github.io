@@ -58,21 +58,21 @@ footer{max-width:820px;margin:0 auto;padding:12px 20px 40px;text-align:right;col
   <div>
     <h1>Daeyun Lim<small>임대윤</small></h1>
     <p>I am an AI and data science student at the <a href="https://www.suwon.ac.kr">University of Suwon</a>. From September 2025 to December 2026 I was an undergraduate researcher in the DS&amp;ML Center with Prof. Hongryul Ahn.</p>
-    <p>I test common assumptions in AI with controlled experiments and report what holds and what does not — including results that went against the hypothesis. Next, I want to build AI for robots and factories that stays reliable when the camera, the objects or the data change.</p>
+    <p>I run controlled experiments to check whether widely used methods in AI actually work, and I report unexpected results as they are. Next, I want to work on AI for robots and factories that keeps working when the camera view, objects or data change.</p>
     <div class="links"><a href="mailto:limdy0109@naver.com">Email</a><a href="https://github.com/ldy1118-git">GitHub</a></div>
   </div>
   <img src="assets/profile.jpg" alt="Photo of Daeyun Lim">
 </div>
 
 <h2>Research</h2>
-<p class="intro">I'm interested in robot learning under viewpoint shift, data-efficient AI for manufacturing, and evaluation that compares against a simple baseline first. First-author papers are highlighted.</p>
+<p class="intro">I'm interested in robot learning under viewpoint shift, data-efficient AI for manufacturing, and model evaluation. First-author papers are highlighted.</p>
 <div class="entry hl">
     <img class="thumb" src="assets/pub_crossview.jpg" alt="Training-data design for each experiment">
     <div>
       <h3>Cross-View Data Reuse versus Augmentation for Small-Data Industrial Defect Segmentation<span class="tag">1st Author</span></h3>
       <div class="authors"><b>Daeyun Lim</b>, J. Jang, H. Ahn</div>
       <div class="venue"><i>KSC 2026</i> · Poster · <span class="award">Excellence Award, DS-DAY 2026</span></div>
-      <p>After a viewpoint change, should we reuse plenty of old-view data or augment a few new-view images? Across 15 view pairs and 6 instance-segmentation models, old-view data — even ~10× more — scored <b>11.7 AP below</b> five new-view images, while augmenting those five beat the baseline in <b>13 of 15 pairs</b>.</p>
+      <p>When the camera view changes, is it better to reuse a large set of old-view images or to augment a few new-view images? Across 15 view pairs and 6 instance segmentation models, old-view data scored <b>11.7 AP below</b> five new-view images even with nearly 10× more images, while augmenting those five beat the baseline in <b>13 of 15 pairs</b>.</p>
       <div class="btns"><a href="https://github.com/ldy1118-git/crossview-defect-seg">Code</a></div>
     </div>
   </div>
@@ -82,7 +82,7 @@ footer{max-width:820px;margin:0 auto;padding:12px 20px 40px;text-align:right;col
       <h3>Comparing Generative AI on De-identified Stock Price Interpolation<span class="tag">1st Author</span></h3>
       <div class="authors"><b>Daeyun Lim</b>, J. Yang, H. Ahn</div>
       <div class="venue"><i>KSC 2026</i> · Poster</div>
-      <p>Under a near random walk, the straight line between two known prices is the expected path — so beating linear interpolation requires real information. 11 LLMs × 2 reasoning efforts on 200 de-identified tasks: <b>none of the 22 settings beat linear interpolation</b>, and newer or higher-effort models were not reliably better.</p>
+      <p>If prices follow a near random walk, the expected path between two known prices is a straight line, so linear interpolation is close to the best possible prediction. We tested 11 LLMs at 2 reasoning efforts on 200 de-identified questions: <b>none of the 22 settings beat linear interpolation</b>, and newer or higher-effort models were not consistently better.</p>
     </div>
   </div>
 <div class="entry">
@@ -91,7 +91,7 @@ footer{max-width:820px;margin:0 auto;padding:12px 20px 40px;text-align:right;col
       <h3>Effects of Generative AI Augmentation for Small-Scale Industrial Defect Detection<span class="tag">2nd Author</span></h3>
       <div class="authors">J. Joo, <b>Daeyun Lim</b>, J. Yang, H. Ahn</div>
       <div class="venue"><i>KCC 2026</i> · <span class="award">Top Excellence Award, DS-DAY 2026</span></div>
-      <p>With 20 images per class, traditional augmentation <i>lowered</i> mAP in every defect class while generative augmentation <i>raised</i> it in every class; stacking both peaked at 8× (≈ +5 mAP), consistent across 6 detectors. My part: augmentation experiments and model comparison.</p>
+      <p>With 20 images per class, traditional augmentation <i>lowered</i> mAP in all three defect classes while generative augmentation <i>raised</i> it in all three. Combining both peaked at 8× (≈ +5 mAP on Cascade Mask R-CNN) and beat the original data on all 6 detectors. My part: augmentation experiments and model comparison.</p>
       <div class="btns"><a href="https://github.com/ldy1118-git/VISION-Instance-Seg">Code</a></div>
     </div>
   </div>
@@ -101,7 +101,7 @@ footer{max-width:820px;margin:0 auto;padding:12px 20px 40px;text-align:right;col
       <h3>Evaluating the Inference Performance of Large Language Models for Predicting Agricultural Injuries<span class="tag">3rd Author</span></h3>
       <div class="authors">H. Jang*, S. Kim*, <b>Daeyun Lim</b>, J. Yang, H. Ahn</div>
       <div class="venue"><i>KSC 2025</i> · <span class="award">Excellence Award, DS-DAY 2025</span></div>
-      <p>Farmer survey answers rewritten as text, judged by LLMs without training: all 8 LLMs beat chance, and the top three ranked 3rd–5th of 15 models including 12 ML baselines.</p>
+      <p>We converted farmer survey answers into text and asked LLMs to predict injuries without any training. All 8 LLMs beat chance, and the top three ranked 3rd–5th of 15 models (including 12 ML baselines) in AUROC.</p>
     </div>
   </div>
 <div class="entry">
@@ -109,7 +109,7 @@ footer{max-width:820px;margin:0 auto;padding:12px 20px 40px;text-align:right;col
     <div>
       <h3>Is It Safe to Remove Bias Terms?</h3>
       <div class="venue muted">Capstone Design · sole author · 2026</div>
-      <p>PaLM and OLMo drop bias terms citing training stability. Across 10 settings of CIFAR-100 models that differ only in bias, that stability gain appeared in <b>none</b>; removing bias cost 1.7–1.9 %p only in ResNets without normalization, and BatchNorm erased the gap.</p>
+      <p>PaLM and OLMo remove bias terms, citing training stability. I trained CIFAR-100 models that differ only in bias under 10 conditions, and removing bias made training more stable in <b>none</b> of them. It cost 1.7–1.9 %p accuracy in ResNets without normalization, and the gap disappeared once BatchNorm was added.</p>
       <div class="btns"><a href="https://github.com/ldy1118-git/bias-removal-stability">Code &amp; data</a></div>
     </div>
   </div>
@@ -118,7 +118,7 @@ footer{max-width:820px;margin:0 auto;padding:12px 20px 40px;text-align:right;col
     <div>
       <h3>Integrated RNA-seq Dataset of Arabidopsis Abiotic-Stress Responses</h3>
       <div class="venue muted">working title · contributed until Dec 2026 (manuscript stage) · team of 3</div>
-      <p>Public samples scattered across five repositories, reprocessed under one pipeline — two-thirds were found only outside GEO. My part: dataset survey, metadata labeling (94% of labels linked to a registry record or the source paper), and technical validation.</p>
+      <p>Public samples from five repositories, reprocessed with a single pipeline; two-thirds of them are not in GEO. My part: dataset survey, metadata labeling (94% of labels backed by a repository record or the source paper), and technical validation.</p>
     </div>
   </div>
 
@@ -128,7 +128,7 @@ footer{max-width:820px;margin:0 auto;padding:12px 20px 40px;text-align:right;col
     <div>
       <h3>Mars-Fit — AI eligibility checker for small-business support programs</h3>
       <div class="venue">Team lead (3) · backend, data, deployment · Jul–Sep 2026<br><span class="award">Top Excellence Award, 2026 AI Hwaseong Challenge (final 8 of 24)</span></div>
-      <p>Checks whether a shop is eligible for each program: collects notices daily, extracts requirements and documents, and matches them to a shop (74 notices, 336 conditions, 52 document types). I built the eligibility engine, OCR and a daily collect → regression-check → deploy pipeline.</p>
+      <p>Tells small-business owners whether they are eligible for each program: collects notices daily, extracts requirements and documents, and checks them against the owner's profile (74 notices, 336 conditions, 52 document types). I built the eligibility engine and OCR, and automated daily collection, regression tests and deployment.</p>
       <div class="tech">Python · OCR · LLM · Vercel</div>
       <div class="btns"><a href="https://github.com/ldy1118-git/ai-hwaseong">Code</a><a href="https://ai-hwaseong-ten.vercel.app">Demo</a></div>
     </div>
@@ -138,7 +138,7 @@ footer{max-width:820px;margin:0 auto;padding:12px 20px 40px;text-align:right;col
     <div>
       <h3>Gilbut — Voice route guidance for mobility-impaired users</h3>
       <div class="venue">KT × Korea Transportation Safety Authority · sole front-end developer · May–Aug 2026</div>
-      <p>Users say a destination; an AI server re-ranks transit routes by stairs, slope, weather and walking ability, and suggests an on-demand bus or accessible taxi. I built all 17 screens — five text sizes, high contrast, voice-first flow, SOS — and fixed bugs that only appeared on real devices.</p>
+      <p>Users say where they want to go; an AI server re-ranks routes by stairs, slope, weather and walking ability, and suggests an on-demand bus or accessible taxi. I built all 17 screens (five text sizes, high contrast, voice guidance, SOS) and fixed bugs that appeared only on real phones.</p>
       <div class="tech">React · TypeScript · Web Speech API · Spring Boot · FastAPI</div>
       <div class="btns"><a href="https://github.com/Gilbut2026">Code (FE · BE · AI)</a></div>
     </div>
@@ -148,7 +148,7 @@ footer{max-width:820px;margin:0 auto;padding:12px 20px 40px;text-align:right;col
     <div>
       <h3>CarNeRF — One video to a 3D car, damage check and price</h3>
       <div class="venue">Team of 4 · RAG listing search and car summaries · Feb–Jul 2026<br><span class="award">Top Excellence Award, USW AI Vibe Coding Hackathon · Encouragement Award, USW Startup Competition</span></div>
-      <p>Semantic search alone cannot keep "under ₩30M", and filters alone cannot read "a reliable family car" — I built a three-stage hybrid search combining both, plus LLM summaries of each car.</p>
+      <p>Vector search alone ignores limits such as "under ₩30M", and filters alone cannot handle requests such as "a reliable family car". I built a three-stage search that combines both, plus LLM summaries of each car.</p>
       <div class="tech">RAG · LLM · vector search · 3D Gaussian Splatting (team)</div>
       <div class="btns"><a href="https://github.com/Wlsghdh/CarNeRF/commits/feat/rag/?author=ldy1118-git">My commits (RAG)</a><a href="https://github.com/Wlsghdh/CarNeRF">Team repo</a></div>
     </div>
